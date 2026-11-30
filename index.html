@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>$PMF - The token of Polgrape</title>
-<meta name="description" content="$PMF is the community token of Polgrape, the memecoin and NFT launchpad on Polygon. Fixed 1B supply. Presale live.">
+<meta name="description" content="$PMF is the community token of Polgrape, the memecoin and NFT launchpad on Polygon. Fixed 1B supply. Presale returns February 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -122,7 +122,7 @@ section{padding:120px 0;position:relative}
 .sec-title{font-size:clamp(36px,5.6vw,62px);margin-bottom:16px;max-width:780px}
 .sec-sub{color:var(--muted);max-width:660px;font-size:17.5px}
 .split{overflow:hidden;display:block;padding-bottom:.08em;margin-bottom:-.08em}
-.split>span{display:block;transform:translateY(112%);will-change:transform}
+.split>span{display:block;will-change:transform}
 .glass{background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--stroke);border-radius:22px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:transform .3s var(--ease),border-color .3s,box-shadow .3s;transform-style:preserve-3d;will-change:transform;position:relative;overflow:hidden}
 .glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(168,85,247,.35),transparent 40%,transparent 60%,rgba(52,211,153,.2));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s;pointer-events:none}
 .glass:hover{border-color:rgba(139,70,245,.45);box-shadow:0 28px 70px rgba(0,0,0,.5),0 0 40px rgba(126,58,230,.15)}
@@ -218,6 +218,10 @@ footer{margin-top:60px}
   .rv{opacity:1;transform:none}
   #loader{display:none}
 }
+/* Fallback: if GSAP/ScrollTrigger failed to load (CDN blocked), never hide content */
+html.no-gsap .rv{opacity:1!important;transform:none!important;filter:none!important}
+html.no-gsap .split>span{transform:none!important}
+html.no-gsap #loader{display:none}
 </style>
 </head>
 <body>
@@ -240,7 +244,7 @@ footer{margin-top:60px}
       <a href="#listings">Listings</a>
       <a href="#polgrape">Polgrape</a>
     </div>
-    <a class="btn sm magnetic" style="margin-left:auto" href="https://polgrape.fun/pmf">Join Presale</a>
+    <a class="btn sm magnetic" style="margin-left:auto" href="https://polgrape.fun/pmf">Presale &middot; Feb 2027</a>
   </div>
 </nav>
 
@@ -255,12 +259,12 @@ footer{margin-top:60px}
     <p class="sub rv">The community token of Polgrape. Fixed supply. Real utility. Built on Polygon.</p>
     <p class="backed rv">Backed by <span>Polgrape</span> - the memecoin + NFT launchpad on Polygon.</p>
     <div class="pills rv">
-      <span class="pill live"><i></i>PRESALE LIVE &middot; GENESIS $0.003</span>
+      <span class="pill">PRESALE RETURNS FEBRUARY 2027 &middot; GENESIS $0.003</span>
       <span class="pill">1,000,000,000 FIXED SUPPLY</span>
       <span class="pill">POWERED BY POLYGON</span>
     </div>
     <div class="cta-row rv">
-      <a class="btn magnetic" href="https://polgrape.fun/pmf">Join the presale</a>
+      <a class="btn magnetic" href="https://polgrape.fun/pmf">Presale returns Feb 2027</a>
       <a class="btn ghost magnetic" href="#tokenomics">Read tokenomics</a>
     </div>
     <div class="scroll-hint rv"><div class="mouse"></div><span>Scroll</span></div>
@@ -272,8 +276,8 @@ footer{margin-top:60px}
     </div>
   </div>
   <div class="ticker"><div class="ticker-track">
-    <span><b>$PMF</b> &nbsp;·&nbsp; POLYGON &nbsp;·&nbsp; FIXED 1B SUPPLY &nbsp;·&nbsp; PRESALE LIVE &nbsp;·&nbsp; NO MINTING &nbsp;·&nbsp; COMMUNITY TOKEN &nbsp;·&nbsp;</span>
-    <span><b>$PMF</b> &nbsp;·&nbsp; POLYGON &nbsp;·&nbsp; FIXED 1B SUPPLY &nbsp;·&nbsp; PRESALE LIVE &nbsp;·&nbsp; NO MINTING &nbsp;·&nbsp; COMMUNITY TOKEN &nbsp;·&nbsp;</span>
+    <span><b>$PMF</b> &nbsp;·&nbsp; POLYGON &nbsp;·&nbsp; FIXED 1B SUPPLY &nbsp;·&nbsp; PRESALE FEB 2027 &nbsp;·&nbsp; NO MINTING &nbsp;·&nbsp; COMMUNITY TOKEN &nbsp;·&nbsp;</span>
+    <span><b>$PMF</b> &nbsp;·&nbsp; POLYGON &nbsp;·&nbsp; FIXED 1B SUPPLY &nbsp;·&nbsp; PRESALE FEB 2027 &nbsp;·&nbsp; NO MINTING &nbsp;·&nbsp; COMMUNITY TOKEN &nbsp;·&nbsp;</span>
   </div></div>
 </header>
 
@@ -295,7 +299,7 @@ footer{margin-top:60px}
         </div>
       </div>
       <div class="glass pad rv tilt">
-        <div class="lbl">Presale</div>
+        <div class="lbl">Previous presale &middot; closed</div>
         <div class="addr">0x2A0d2E54eA2a5770A4A54FEE4033b7Ae3B092e54</div>
         <div class="rowbtns">
           <button class="mini-btn" data-copy="0x2A0d2E54eA2a5770A4A54FEE4033b7Ae3B092e54">Copy address</button>
@@ -315,12 +319,12 @@ footer{margin-top:60px}
       <p class="sec-sub rv">Sequential rounds, two weeks each. When a round sells out or ends, the next price applies.</p>
     </div>
     <div class="grid3">
-      <div class="glass pad round live-now live-pulse rv tilt">
-        <span class="tag">LIVE NOW</span>
+      <div class="glass pad round rv tilt">
+        <span class="tag soon">FEBRUARY 2027</span>
         <div class="lbl">Round 1</div>
         <div class="price">$0.003</div>
         <h3>Genesis</h3>
-        <p style="color:var(--muted);font-size:15px">The earliest price. Active now on polgrape.fun/pmf.</p>
+        <p style="color:var(--muted);font-size:15px">The earliest price. Returns February 2027 on polgrape.fun/pmf.</p>
       </div>
       <div class="glass pad round rv tilt">
         <span class="tag soon">NEXT</span>
@@ -422,7 +426,7 @@ footer{margin-top:60px}
       <h2 class="sec-title split-me rv">Four ways in.</h2>
     </div>
     <div class="grid4">
-      <div class="glass pad step rv tilt"><div class="n">1</div><h3>Join the presale</h3><p style="color:var(--muted)">Buy at Genesis $0.003 on polgrape.fun/pmf while the round is open.</p></div>
+      <div class="glass pad step rv tilt"><div class="n">1</div><h3>Presale returns Feb 2027</h3><p style="color:var(--muted)">Buy at Genesis $0.003 on polgrape.fun/pmf when the round opens in February 2027.</p></div>
       <div class="glass pad step rv tilt"><div class="n">2</div><h3>Tap to earn</h3><p style="color:var(--muted)">Daily taps earn your first $PMF from the community rewards pool.</p></div>
       <div class="glass pad step rv tilt"><div class="n">3</div><h3>Complete tasks</h3><p style="color:var(--muted)">Follow, repost, join the community. Real actions, real rewards.</p></div>
       <div class="glass pad step rv tilt"><div class="n">4</div><h3>Catch airdrops</h3><p style="color:var(--muted)">Limited community airdrops drop $PMF straight to participants.</p></div>
@@ -463,7 +467,7 @@ footer{margin-top:60px}
           <li>Rewards pool for tappers, tasks and airdrops</li>
         </ul>
         <div class="dual-cta">
-          <a class="btn ghost magnetic" href="https://polgrape.fun/pmf">Join the $PMF presale</a>
+          <a class="btn ghost magnetic" href="https://polgrape.fun/pmf">Presale returns Feb 2027</a>
         </div>
       </div>
     </div>
@@ -489,6 +493,14 @@ footer{margin-top:60px}
 <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+// Fallback: if GSAP/ScrollTrigger did not load (CDN blocked/slow), show all content.
+setTimeout(function(){
+  if(window.gsap && window.ScrollTrigger) return;
+  document.documentElement.classList.add('no-gsap');
+  var l=document.getElementById('loader'); if(l) l.classList.add('done');
+},2000);
+</script>
 <script>
 // ---------- preloader ----------
 window.addEventListener('load',()=>{setTimeout(()=>document.getElementById('loader').classList.add('done'),500)});
@@ -547,6 +559,7 @@ try{
 }catch(e){}
 
 // ---------- gsap cinema ----------
+try{
 gsap.registerPlugin(ScrollTrigger);
 if(lenis)lenis.on('scroll',ScrollTrigger.update);
 gsap.to('#progress',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
@@ -571,6 +584,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{
   gsap.fromTo(el,{y:38,opacity:0,filter:'blur(10px)'},{y:0,opacity:1,filter:'blur(0px)',duration:.95,ease:'power3.out',
     delay:Math.min((i%4)*.06,.18),scrollTrigger:{trigger:el,start:'top 88%'}});
 });
+}catch(e){document.documentElement.classList.add('no-gsap');}
 
 // ---------- tilt ----------
 if(window.matchMedia('(pointer:fine)').matches){
